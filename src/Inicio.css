@@ -1,0 +1,75 @@
+.inicio-content {
+    background-color: #FDEDCC;
+    height: 145vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.inicio-overlay {
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding-top: 50px;
+    text-align: center;
+    z-index: 10;
+}
+
+.inicio-titulo {
+    font-size: 2.5rem;
+    color: #2F5592;
+    margin: 0;
+    font-family: 'Gliker', sans-serif;
+}
+
+.inicio-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+    width: 90%;
+    height: 90%;
+}
+
+.inicio-images img {
+    position: static;
+    object-fit: cover;
+    height: auto;
+    max-width: 250px;
+}
+
+.team-member-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    width: 100%;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.team-member-card .member-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin-bottom: 5px;
+}
+
+.member-name {
+    color: #2F5592;
+    font-family: 'Gliker', sans-serif;
+    margin: 0;
+    text-align: left;
+    width: 63%;
+}
+
+.member-description {
+    color: #666666;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    text-align: left;
+    width: 63%;
+}

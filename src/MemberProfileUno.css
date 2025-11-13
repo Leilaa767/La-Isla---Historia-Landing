@@ -1,0 +1,107 @@
+.primerframe-background {
+    width: 100%;
+    min-height: 70vh;
+    background: #DF7823;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.primerframe-main-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90%;
+    max-width: 1200px;
+    padding: 3rem 0;
+    margin-top: -25px;
+}
+
+
+.primerframe-img-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding-right: 50px;
+    text-align: center;
+}
+
+.primera-foto {
+    width: 350px; 
+    max-width: 40vw;
+    border-radius: 0;
+    box-shadow: none;
+    object-fit: cover;
+    display: block;
+    border-radius: 50%;
+}
+
+.primerframe-titulo {
+    font-size: 5.5rem;
+    color: #E9DA86; 
+    margin-bottom: 0;
+    margin-top: -35px;
+    font-family: 'Gliker', sans-serif;
+    line-height: 1;
+    z-index: 10;
+}
+
+.primerframe-subtitulo-vertical {
+    font-size: 1.5rem;
+    color: #E9DA86;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    position: absolute;
+    left: -50px;
+    top: 65%;
+    transform: translateY(-50%) rotate(-90deg);
+    transform-origin: 0 0;
+    letter-spacing: 0.5rem;
+}
+
+
+.primerframe-text-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 20px;
+}
+
+.primerframe-descripcion {
+    color: #FFF; 
+    width: 100%;
+    max-width: 550px;
+    text-align: left;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.primerframe-boton {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bolder;
+    color: #FFF;
+    background-color: #CB5331;
+    border: none;
+    box-shadow: #962C0F -7px 8px 0px;
+    border-radius: 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+    text-shadow: none;
+}
+
+.primerframe-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0;
+}
